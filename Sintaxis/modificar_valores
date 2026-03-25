@@ -1,0 +1,24 @@
+# Variables en Python
+
+# Declaracion e inicializacion de variables
+edad = 28
+altura = 1.65
+pais = 'Guatemala'
+
+# Acceder a las varaibles
+print('Valores iniciales: ')
+print('Tu edad es:', edad)
+print('Tu altura es:', altura)
+print('Tu pais es:', pais)
+print("\n")
+
+# Modificar el valor de las variables
+edad = 35
+altura = 1.80
+pais = 'Honduras'
+
+# Acceder a las varaibles
+print('Valores Modificados: ')
+print('Tu edad es:', edad)
+print('Tu altura es:', altura)
+print('Tu pais es:', pais)

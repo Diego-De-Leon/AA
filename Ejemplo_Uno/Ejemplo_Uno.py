@@ -1,0 +1,12 @@
+# DJDLA
+print("Hola")
+print("Mis nombres son:")
+print("Diego")
+print("Jose")
+print("Mis apellidos son:")
+print("De Leon")
+print("Alvarado")
+print("Soy de 5to Computacion")
+print("Seccion 'A'")
+print("Clave 17")
+print("EXCELENTE")
